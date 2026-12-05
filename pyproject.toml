@@ -13,7 +13,7 @@ requires-python = ">=3.12"
 authors = [{ name = "Parag Sawant" }]
 keywords = ["spiffe", "zero-trust", "edge", "crdt", "mtls", "ai-agents"]
 classifiers = ["Programming Language :: Python :: 3.12", "Topic :: Security", "License :: OSI Approved :: Apache Software License"]
-dependencies = ["cryptography>=50.0,<51"]
+dependencies = ["cryptography>=50.0,<52"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8.3", "pytest-cov>=5.0", "hypothesis>=6.112", "ruff>=0.8", "mypy>=1.13", "bandit>=1.7", "pip-audit>=2.7"]
